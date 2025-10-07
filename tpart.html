@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yam's TPART</title>
+    <link rel="stylesheet" href="CSS/styles.css"/>
+    <marquee scrolldelay="6" truespeed="true" scrollamount="1" class="text-gray-100"> Yam's Tour Par Tour</marquee>
+</head>
+<body>
+    <section>
+        <h1> Yams</h1>
+        <img src="image/yams.png" alt="title" />
+        <div class="form-container">
+            <button onclick="window.location.href='index.html';">Choisir menu</button>
+        </div>
+    </section>
+
+    <section class="sec1">
+        <div class="container">
+            <header>
+                <h1 id="header-text">En-tête</h1>  <!-- Texte du header modifié par le JSON -->
+                <form id="file-form">
+                    <input type="file" id="file-input" accept=".json"/>
+                    <button type="submit">Charger Fichier JSON</button>
+                </form>
+            </header>
+            <div class="flexbox">
+                <div class="side left">
+                    <button id="prev">Tour Précédent</button>
+                </div>
+                <div class="center">
+                    <div class="content-box">
+                        <h2 id="tour-title">Contenu</h2> 
+                        <p id="dés-info">Dés obtenus: </p> 
+                        <p id="challenge-info">Challenge: </p> 
+                        <p id="score-info">Score du tour: </p> 
+                    </div>
+                </div>
+                <div class="side right">
+                    <button id="next">Tour Suivant</button>
+                </div>
+            </div>
+            <div class="bottom-box">
+                <p id="final-score">Score Final: </p> <!-- Score total des joueurs -->
+            </div>
+        </div>   
+    </section>
+    
+    <script src="js/data2.js"></script>  
+</body>
+</html>

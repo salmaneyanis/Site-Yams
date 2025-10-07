@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yam's GLOBAL</title>
+    <link rel="stylesheet" href="CSS/styles.css"/>
+    <marquee scrolldelay="6" truespeed="true" scrollamount="1" class="text-gray-100"> Yam's GLOBAL</marquee>
+</head>
+<body>
+    <section>
+        <h1> Yams</h1>
+        <img src="image/yams.png" alt="title" />
+        <div class="form-container">
+            <button onclick="window.location.href='index.html';">Choisir menu</button>
+        </div>
+        <div class="container">
+            <h1>Feuille de Score Yam's</h1>
+            <div class="game-info">
+                <p><strong>Code Partie:</strong> <span id="game-code"></span></p>
+                <p><strong>Date:</strongf> <span id="game-date"></span></p>
+                <p><strong>Joueur 1:</strong> <span id="player1"></span></p>
+                <p><strong>Joueur 2:</strong> <span id="player2"></span></p>
+            </div>
+
+            <h2>Résultats par tour</h2>
+            <table class="score-table">
+                <thead>
+                    <tr>
+                        <th>Tour</th>
+                        <th>Challenge</th>
+                        <th>Joueur 1 (Score)</th>
+                        <th>Joueur 2 (Score)</th>
+                    </tr>
+                </thead>
+                <tbody id="rounds-tbody">
+                    <!-- Les résultats des tours seront insérés ici -->
+                </tbody>
+            </table>
+
+            <div class="final-scores">
+                <h3>Scores Finaux</h3>
+                <p><strong>Joueur 1 (Final):</strong> <span id="final-score-1"></span></p>
+                <p><strong>Joueur 2 (Final):</strong> <span id="final-score-2"></span></p>
+            </div>
+        </div>
+    </section>
+    <script src="js/data.js"></script>
+</body>
+</html>
